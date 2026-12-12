@@ -8,13 +8,7 @@
 
 </div>
 
-## About my work
-
-I'm **Prisha Srivastava**, a Computer Science undergraduate at **Manipal Institute of Technology, Bengaluru**.
-
-I'm interested in what makes computing systems **intelligent, secure and dependable** — from network protocols and practical systems engineering to machine learning inference and security research. I build projects to investigate how ideas behave in practice, with particular attention to experimental design, failure cases and measurable performance.
-
-My current focus is on **adaptive ML inference**, **digital media forensics**, **networked systems**, and **applied research**.
+<img src="assets/about.svg" width="100%" alt="Computer Science at MIT Bengaluru. Exploring intelligent, secure and efficient systems: adaptive ML inference, digital forensics, networked systems and quantum computing." />
 
 <img src="assets/section.svg" alt="" width="100%"/>
 
