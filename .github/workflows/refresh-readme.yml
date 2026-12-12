@@ -1,6 +1,10 @@
 name: Refresh profile analytics
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/refresh-readme.yml'
   schedule:
     - cron: '17 3 * * *'
 permissions:
