@@ -14,15 +14,17 @@
 
 ## Selected engineering work
 
-| Project | What I'm investigating |
-|:--|:--|
-| [**Adaptive Systems**](https://github.com/srivastavaprisha29-ops/Adaptive-Systems) | Resource-aware ML inference and the trade-off between tail latency, accuracy and runtime decisions. |
-| [**CyberTwin**](https://github.com/srivastavaprisha29-ops/CyberTwin) | Deepfake detection, cross-dataset robustness, calibration and forensic evaluation. |
-| [**APEX**](https://github.com/srivastavaprisha29-ops/APEX) | Motorsport telemetry, physics-led visualization and ML-driven analysis. |
-| [**NetworkTrain**](https://github.com/srivastavaprisha29-ops/NetworkTrain) | Interactive representations of packet flow, protocol layers and network behavior. |
-| [**Subnet Studio**](https://github.com/srivastavaprisha29-ops/Subnet-Studio) | CIDR, VLSM, subnet analysis and hands-on networking practice. |
-| [**RoboMaze**](https://github.com/srivastavaprisha29-ops/Robomaze) | Camera-based gesture interaction, computer vision and real-time game systems. |
-| [**QC**](https://github.com/srivastavaprisha29-ops/QC) | Early-stage quantum computing exploration and lab work. |
+<div align="center">
+
+<a href="https://github.com/srivastavaprisha29-ops/Adaptive-Systems"><img src="assets/project-Adaptive-Systems.svg" width="48%" alt="Adaptive Systems — Resource-aware ML inference"/></a> <a href="https://github.com/srivastavaprisha29-ops/CyberTwin"><img src="assets/project-CyberTwin.svg" width="48%" alt="CyberTwin — Digital media forensics"/></a>
+
+<a href="https://github.com/srivastavaprisha29-ops/APEX"><img src="assets/project-APEX.svg" width="48%" alt="APEX — Motorsport telemetry"/></a> <a href="https://github.com/srivastavaprisha29-ops/NetworkTrain"><img src="assets/project-NetworkTrain.svg" width="48%" alt="NetworkTrain — Network protocol visualization"/></a>
+
+<a href="https://github.com/srivastavaprisha29-ops/Subnet-Studio"><img src="assets/project-Subnet-Studio.svg" width="48%" alt="Subnet Studio — IP networking lab"/></a> <a href="https://github.com/srivastavaprisha29-ops/Robomaze"><img src="assets/project-Robomaze.svg" width="48%" alt="RoboMaze — Gesture-driven computer vision"/></a>
+
+<a href="https://github.com/srivastavaprisha29-ops/QC"><img src="assets/project-QC.svg" width="48%" alt="Quantum Lab — Quantum computing exploration"/></a> 
+
+</div>
 
 <img src="assets/section.svg" alt="" width="100%"/>
 
